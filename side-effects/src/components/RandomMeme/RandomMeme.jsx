@@ -36,7 +36,7 @@ export default function RandomMeme() {
     <div className="meme-page">
       <h1 className="meme-title">Random Meme Generator 😆</h1>
 
-      {/* Explanation */}
+  
       <div className="meme-info">
         <h2>What’s happening here?</h2>
         <p>
@@ -57,7 +57,7 @@ export default function RandomMeme() {
         </ul>
       </div>
 
-      {/* Meme Generator */}
+      
       <div className="meme-container">
         <div className="form">
           <div className="input-group">
