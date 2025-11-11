@@ -1,0 +1,157 @@
+
+.meme-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: transparent;
+  color: white;
+  padding: 40px 60px;
+  box-sizing: border-box;
+}
+
+
+.meme-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: left;
+  color: white;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+
+.meme-info {
+  background: #1e1e1e;
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+  margin-bottom: 50px;
+  width: 100%;
+}
+
+.meme-info h2 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.meme-info p {
+  color: #ccc;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.meme-info code {
+  background: #2a2a2a;
+  padding: 3px 6px;
+  border-radius: 5px;
+  font-family: "Fira Code", monospace;
+  color: #a8ffef;
+}
+
+.meme-info ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.meme-info li {
+  color: #ddd;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+
+.meme-form {
+  background: #1e1e1e;
+  border-radius: 20px;
+  padding: 25px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+}
+
+.meme-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  color: white;
+  font-size: 0.95rem;
+  flex: 1;
+}
+
+.meme-form input {
+  background: #111;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  padding: 10px 15px;
+  margin-top: 5px;
+  outline: none;
+}
+
+.meme-form input:focus {
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.meme-form button {
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.meme-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+
+.meme-display {
+  background: #1e1e1e;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+}
+
+.meme-display img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.meme-display span {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: white;
+  text-shadow: 2px 2px 10px black;
+}
+
+.meme-display .top {
+  top: 10px;
+}
+
+.meme-display .bottom {
+  bottom: 10px;
+}
+
+
+@media (max-width: 900px) {
+  .meme-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .meme-form button {
+    width: 100%;
+  }
+}
